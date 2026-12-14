@@ -1,3 +1,5 @@
+Note: This is one of my Lab exercise when i am as a student in Chalmers university, Sweden.
+
 In this lab, you will write a Python program to perform a very basic bioinformatics task: loading genetic information (in the form of DNA sequences) from a text file and computing how many times different amino acids appear in a corresponding protein.
 
 You will develop the program step by step, adding more functionality as you go. The assignment has three parts, each of which corresponds to a task that the final program needs to solve:
